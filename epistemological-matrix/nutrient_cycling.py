@@ -24,7 +24,7 @@ See DIFFERENTIAL_FRAME.md at the repository root for the full AI-reader
 contract and claim template.
 
 Part of the Permeable Intelligence Commons
-License: MIT (c) 2025 JinnZ2
+License: CC0 1.0 Universal
 """
 
 import math

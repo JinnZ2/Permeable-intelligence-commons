@@ -17,7 +17,7 @@
 ├── DIFFERENTIAL_FRAME.md              # AI-reader ontology contract (dX/dt under bounds)
 ├── Executive-summary.md               # Full framework manifesto and philosophical foundations
 ├── In-work.md                         # Current development focus and design principles
-├── LICENSE                            # MIT license
+├── LICENSE                            # CC0 1.0 Universal licence
 ├── epistemological-matrix/
 │   ├── README.md                      # Module documentation
 │   ├── __main__.py                    # CLI interface / self-analysis demo
